@@ -99,7 +99,6 @@ h1.title {
 .heading1__box_left h5 {
    font-weight: 400;
    margin-bottom: 10px;
-   /* font-style: italic; */
    color: var(--text-color-01);
    letter-spacing: 1px;
 }
@@ -245,10 +244,6 @@ h1.title {
    min-height: 381px;
 }
 
-.module1__content h2 span span {
-   color: red;
-}
-
 .module1__item ul {
    list-style: none;
    margin: 0px;
@@ -288,11 +283,20 @@ h1.title {
    top: -2px;
 }
 
+.module1__item li.list {
+   display: block;
+}
+
+.module1__item li.list::before {
+   content: '\f04b';
+   color: var(--primary-color-03);
+   font-weight: 900;
+   top: -2px;
+}
+
 .module1__item li.sub::before {
    content: '\f111';
 }
-
-
 
 .module1__item li.top {
    position: relative;
