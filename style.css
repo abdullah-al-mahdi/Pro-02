@@ -21,21 +21,22 @@ body {
    background-color: var(--bg-color-01);
    font-family: Arial, Helvetica, sans-serif;
    padding-top: 30px;
-   line-height: auto;
    padding-bottom: 6px;
+   line-height: auto;
 }
 
 a {
    color: var(--primary-color-02);
    font-weight: bold;
    transition: 0.4s;
+   text-decoration: solid;
 }
 
 hr {
    color: rgba(255, 255, 255, 0.3);
 }
 
-pre {
+p, pre {
    color: var(--text-color-01);
 }
 
@@ -95,22 +96,26 @@ h1.title {
    padding-left: 25px;
 }
 
-.heading1__box_left h5 span:nth-child(2) {
-   margin-left: 50px;
+.heading1__box_left h5 {
+   font-weight: 400;
+   margin-bottom: 10px;
+   /* font-style: italic; */
+   color: var(--text-color-01);
+   letter-spacing: 1px;
 }
 
-.heading1__box_right {
-   padding-right: 25px;
+.heading1__box_left h5 span {
+   margin-right: 50px;
 }
 
-.Pro_link {
-   padding: 10px 20px 0px;
+.heading1__box_left h5 span:last-child {
+   margin-right: 0px;
 }
 
 .Pro_link a {
    text-transform: uppercase;
    font-size: 12px;
-   margin: 0px 5px;
+   padding-right: 10px;
    color: var(--text-color-03);
 }
 
@@ -135,11 +140,13 @@ h1.title {
 ======================================================| */
 
 .module1__item {
-   min-height: 300px;
+   box-sizing: border-box;
+   height: calc(100% - 24px);
+   margin-bottom: 24px;
+
    background-color: var(--card-bg-01);
    border: 1px solid var(--border-color-01);
    border-top: 5px solid var(--border-color-01);
-   margin-bottom: 24px;
    padding: 25px;
    transition: 0.3s;
 }
@@ -210,8 +217,8 @@ h1.title {
 }
 
 .module1__item h3 {
-   font-size: 20px;
-   font-weight: 600;
+   font-size: 22px;
+   font-weight: 500;
    color: var(--text-color-01);
    margin-bottom: 15px;
 }
@@ -227,6 +234,17 @@ h1.title {
    margin-top: 20px;
 }
 
+.module-container .module1__content {
+   min-height: 281px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+}
+
+.module-container .Unlisted .module1__content {
+   min-height: 381px;
+}
+
 .module1__content h2 span span {
    color: red;
 }
@@ -235,13 +253,11 @@ h1.title {
    list-style: none;
    margin: 0px;
    padding: 0px;
-   display: grid;
-   grid-template-columns: repeat(2, 1fr);
 }
 
 .module1__item ul li {
    list-style-type: none;
-   display: block;
+   display: inline-block;
    position: relative;
    padding-left: 20px;
    margin-bottom: 5px;
@@ -261,12 +277,22 @@ h1.title {
    font-style: normal;
 }
 
+.module1__item li.date {
+   display: block;
+}
+
 .module1__item li.date::before {
    content: '\f024';
    color: var(--primary-color-03);
    font-weight: 900;
    top: -2px;
 }
+
+.module1__item li.sub::before {
+   content: '\f111';
+}
+
+
 
 .module1__item li.top {
    position: relative;
